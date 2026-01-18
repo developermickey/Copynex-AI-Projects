@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Lexend", sans-serif;
+    font-weight: 500;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    background-color: #1E1E1E;
+    font-family: "Lexend", sans-serif;
+    font-weight: 500;
+}
+
+.container {
+    width: 100%;
+    max-width: 1660px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    width: 100%;
+    height: 80px;
+}
+
+header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+}
+
+header h1 {
+    color: #FFFFFF;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+header nav ul li a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s ease;
+    font-weight: 300;
+}
+
+header nav ul li a:hover {
+    color: #c8c8c8;
+}
+
+header .nav-btn {
+    padding: 10px 30px;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+}
+header .nav-btn:hover {
+    background-color: #e0e0e0;
+}
+
+
+/* Hero Section CSS Start */
+
+.hero {
+    width: 100%;
+    height: calc(750px - 80px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #FFFFFF;
+    padding: 0 20px;
+    
+}
+
+.hero .hero-content {
+    width: 100%;
+    max-width: 1286px;
+    margin: 0 auto;
+    padding-top: 350px;
+}
+
+.hero .hero-content h2 {
+    font-size: 98px;
+    margin-bottom: 20px;
+    font-weight: 400;
+    background: linear-gradient(to bottom,#FFFFFF 70%,rgba(255, 255, 255, 0) 108.22%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    line-height: 119%;
+    letter-spacing: 2%;
+}
+
+.hero .hero-content p {
+    max-width: 1021px;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 42px;
+    letter-spacing: 2%;
+    margin: 0 auto 40px auto;
+}
+
+.hero .bottom-content {
+    width: 100%;
+    height: 500px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero .bottom-content::before {
+    content: "";
+    position: absolute;
+    top: 530px;
+    left: 0;
+    width: 100%;
+    height: 500px;
+    background-image: url("./bg.png");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+}
+
+
+.form-card {
+    width: 100%;
+    max-width: 1280px;
+    height: 400px;
+    margin: 0 auto;
+    border-radius: 16px;
+    padding: 50px;
+    background: linear-gradient(180deg, rgba(48, 113, 225, 0.2) 0%, rgba(0, 0, 0, 0.2) 67.59%);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(25px);
+}
+
+.form-card textarea {
+    width: 100%;
+    max-width: 1180px;
+    height: 250px;
+    border: 1.5px solid #ffffffa8;
+    border-radius: 8px;
+    padding: 20px;
+    font-size: 18px;
+    margin-bottom: 20px;
+    background: transparent;
+    color: #fff;
+}
+
+.form-card textarea::placeholder {
+    color: #ffffffa8;
+}
+
+
+.form-card .btn-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.form-card .btn-group button {
+    padding: 12px 30px;
+    background-color: transparent;
+    color: #fff;
+    border: 1.5px solid #ffffffa8;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+
+.form-card .btn-group .generate-btn {
+    background-color: #3071E1;
+    border: none;
+}
+/* Hero Section CSS End */
+
+
+
+
+
+
+
+
+
+
+
+
